@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Waquas Ahmed</h1>
+  <h1>I'm HavenFox</h1>
   <h3>Senior Full-Stack &amp; AI Application Developer</h3>
   <p>Building reliable web applications and AI-powered products that turn complex workflows and unstructured data into useful outcomes.</p>
   <p><strong>4+ years</strong> across backend and full-stack development, REST APIs, cloud-ready applications, and LLM integrations.</p>
