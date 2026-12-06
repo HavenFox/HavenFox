@@ -17,14 +17,6 @@
 - **Full-stack development:** React, Vue, Nuxt, Next.js, TypeScript, and responsive user experiences.
 - **Delivery:** Agile collaboration, code reviews, CI/CD, cloud tooling, and technical documentation.
 
-## Featured AI Solutions
-
-| Solution | Highlights |
-| --- | --- |
-| AI Phone Receptionist | Automated call handling and missed-call SMS follow-ups |
-| AI Resume Matching | Candidate-to-job relevance scoring and hallucination detection |
-| AI Market Analysis Dashboard | Structured insight generation from market information |
-
 ## Technical Skills
 
 <table>
