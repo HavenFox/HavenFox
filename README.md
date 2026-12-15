@@ -19,41 +19,17 @@
 
 ## Technical Skills
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Languages</h3>
-      <img src="https://skillicons.dev/icons?i=python,js,ts" alt="Python, JavaScript, TypeScript" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>Frontend</h3>
-      <img src="https://skillicons.dev/icons?i=react,vue,nuxtjs,nextjs,tailwind" alt="React, Vue, Nuxt, Next.js, Tailwind CSS" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Backend</h3>
-      <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express" alt="Django, FastAPI, Node.js, Express" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>Databases</h3>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Cloud &amp; DevOps</h3>
-      <img src="https://skillicons.dev/icons?i=aws,kubernetes,git" alt="AWS, Kubernetes, Git" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>AI &amp; LLM</h3>
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/claude-dark.svg" width="48" height="48" alt="Claude" title="Claude" />
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/chatgpt-dark.svg" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
-      <img src="./profile/llm-integration.svg" width="48" height="48" alt="LLM integration" title="LLM integration" />
-      <img src="./profile/prompt-engineering.svg" width="48" height="48" alt="Prompt engineering" title="Prompt engineering" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./profile/ai-llm-skills.svg" alt="AI and LLM skills" width="820" />
+</p>
+
+<p align="center">
+  <img src="./profile/backend-skills.svg" alt="Backend development skills" width="820" />
+</p>
+
+<p align="center">
+  <img src="./profile/frontend-skills.svg" alt="Frontend development skills" width="820" />
+</p>
 
 ## Education
 
