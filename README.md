@@ -55,34 +55,14 @@
   </tr>
 </table>
 
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img src="./profile/top-langs.svg" alt="Most used languages" />
-  <img src="./profile/stats.svg" alt="GitHub statistics" />
-</p>
-
-## 📊 GitHub Statistics in Detail
-
-<p align="center">
-  <img src="./profile/stats-detailed.svg" alt="Detailed GitHub activity statistics" />
-</p>
-
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wahmed3900/wahmed3900/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/wahmed3900/wahmed3900/output/github-contribution-grid-snake.svg" />
-</picture>
-
 ## Education
 
 <table>
   <tr>
     <td width="48" valign="top"><img src="./profile/education-icon.svg" width="40" height="40" alt="Education" /></td>
     <td valign="top">
-      <sub><strong>SEP 2014 – AUG 2017</strong></sub><br />
-      <strong>BACHELOR'S DEGREE, COMPUTER SCIENCE</strong> &nbsp;—&nbsp; <strong>CALIFORNIA STATE UNIVERSITY, SACRAMENTO</strong>
+      <sub><strong>SEP 2016 – AUG 2018</strong></sub><br />
+      <strong>BACHELOR'S DEGREE, COMPUTER SCIENCE</strong> &nbsp;—&nbsp; <strong>Universidade Lusófona de Humanidades e Tecnologias</strong>
     </td>
   </tr>
   <tr><td colspan="2" height="18"></td></tr>
@@ -90,7 +70,7 @@
     <td width="48" valign="top"><img src="./profile/education-icon.svg" width="40" height="40" alt="Education" /></td>
     <td valign="top">
       <sub><strong>APR 2010 – SEP 2012</strong></sub><br />
-      <strong>ASSOCIATE'S DEGREE, COMPUTER SCIENCE</strong> &nbsp;—&nbsp; <strong>AMERICAN RIVER COLLEGE</strong>
+      <strong>BACHELOR'S DEGREE, BUSINESS MANAGEMENT</strong> &nbsp;—&nbsp; <strong>Damelin College</strong>
     </td>
   </tr>
 </table>
@@ -101,6 +81,6 @@ I'm open to opportunities and collaborations in full-stack engineering, backend 
 
 <p align="center">
   <a href="https://github.com/wahmed3900"><img src="https://img.shields.io/badge/GITHUB-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/kelvin-esteves-82777b114/"><img src="https://img.shields.io/badge/LINKEDIN-34292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/kelvin-esteves-82777b114/"><img src="https://img.shields.io/badge/LINKEDIN-34292F?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:wahmed07860786@gmail.com"><img src="https://img.shields.io/badge/EMAIL-B42318?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
